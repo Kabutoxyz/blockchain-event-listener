@@ -1,1 +1,0 @@
-# blockchain-event-listener\n\nListen for on-chain events (transfers, swaps) via WebSocket with Telegram alerts\n\n## Usage\n```bash\npython main.py [block_count]\n```
